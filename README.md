@@ -6,8 +6,10 @@ The website presents the institute's mission, services, community, and contact s
 
 ## 🌐 Live Demo
 
+Live Hosted Website on netlify :
+
 GitHub Pages Deployment:
-https://yourusername.github.io/idr-website/
+https://github.com/eevnat/idr-website
 
 ## 📌 Project Overview
 
@@ -101,7 +103,7 @@ cube.svg
 
 Clone the repository:
 
-git clone https://github.com/yourusername/idr-website.git
+git clone https://github.com/eevnat/idr-website
 
 Navigate into the project folder:
 
@@ -123,7 +125,7 @@ Steps used:
 
 The website is automatically available at:
 
-https://yourusername.github.io/idr-website/
+https://github.com/eevnat/idr-website
 
 ## 🎯 Learning Outcomes
 
