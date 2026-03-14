@@ -6,7 +6,8 @@ The website presents the institute's mission, services, community, and contact s
 
 ## 🌐 Live Demo
 
-Live Hosted Website on netlify :
+Live Hosted Website on vercel.app :
+https://idr-website-navy.vercel.app/
 
 GitHub Pages Deployment:
 https://github.com/eevnat/idr-website
